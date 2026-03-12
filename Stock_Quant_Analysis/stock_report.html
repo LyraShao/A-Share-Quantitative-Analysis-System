@@ -1,0 +1,71 @@
+
+<html>
+<head>
+<style>
+body {
+    background-color:#dce9f7;
+    font-family:"Times New Roman";
+    text-align:center;
+}
+.container {
+    width:1000px;
+    margin:auto;
+}
+.info-table {
+    margin:auto;
+    border-collapse:collapse;
+    font-size:18px;
+}
+.info-table td {
+    padding:12px 40px;
+}
+img {
+    display:block;
+    margin:auto;
+}
+.watermark {
+    position:fixed;
+    top:40%;
+    left:20%;
+    font-size:80px;
+    color:rgba(0,0,0,0.3);
+    transform:rotate(-30deg);
+    font-style:italic;
+}
+</style>
+</head>
+<body>
+<div class="watermark">
+Shao Xian Quant Project
+</div>
+<div class="container">
+<h1>A-Share Quantitative Research Report</h1>
+<h3>Professor Weidaijun Lab</h3>
+<h3>Author: 邵宪</h3>
+<br>
+<table class="info-table">
+<tr>
+<td><b>股票代码</b><br>000016.SZ</td>
+<td><b>数据区间</b><br>2022-01-04 00:00:00 ~ 2024-10-10 00:00:00</td>
+<td><b>平均收益率</b><br>-0.0008</td>
+</tr>
+<tr>
+<td><b>最大涨幅</b><br>0.1018</td>
+<td><b>最大跌幅</b><br>-0.1015</td>
+</tr>
+</table>
+<br><br>
+<h2>趋势预测结果</h2>
+<p style="font-size:22px">
+模型预测下一交易日趋势：  
+<b>预测明日下跌 📉</b>
+</p>
+<br>
+<h2>K线图</h2>
+<img src="kline_chart.png" width="900">
+<br>
+<h2>收益率分布</h2>
+<img src="return_distribution.png" width="700">
+</div>
+</body>
+</html>
